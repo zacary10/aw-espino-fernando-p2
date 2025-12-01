@@ -1,0 +1,297 @@
+:root{
+    --blanco: white;
+    --negro: black;
+    --azul: #0000ff;
+}
+
+html {
+    font-size: 1.6rem;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.fondo{
+    background-color: #778DA9;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo {
+    margin-left: 100px;
+}
+
+.titulo {
+    margin-left: 20px;
+}
+
+.navegacion {
+    background-color: #475569;
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    padding: 20px 0;
+    font-weight: bold;
+}
+
+
+.navegacionhistoria {
+    background-color: #475569;
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    padding: 20px 0;
+    font-weight: bold;
+}
+
+
+a {
+    color: var(--negro);
+    text-decoration: none;
+}
+
+.titulomedio {
+    color: rgb(85, 59, 59);
+    padding: 180px 20px;
+    position: relative;
+    text-align: center;
+}
+
+.fondodeinsti {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.juntos{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    color: white;
+}
+
+.boton{
+    margin-top: 20px;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+
+}
+
+
+.separacion {
+    text-align: center;
+    padding-bottom: 50px;
+    margin-top: 80px;
+}
+
+.artic{ 
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+article{
+    background-color: rgb(163, 164, 177);
+    text-align: center;
+    padding: 50px;
+    width: 360px;
+    border-radius: 10px;
+}
+
+.pala {
+    text-align: justify;
+    margin-top: 20px;
+}
+
+.footerpaginas{
+    text-align: center;
+    background-color: #778DA9;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+.historia{
+    display: block;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 800px;
+    height: auto;
+}
+
+.color {
+    background-color: #778DA9;
+    padding: 80px 40px;    
+    max-width: 1600px;      
+    margin: 100px auto;
+    border-radius: 10px;
+}
+
+
+.textito{
+    margin: 100px auto;
+    background-color: #778DA9;
+    padding: 40px 60px;
+    max-width: 1500px;
+    border-radius: 10px;
+}
+
+
+.marginse{
+    text-align: center;
+}
+body{
+    background-color: #3d424b;
+}
+
+.parramid{
+    border-top: 5px solid black;
+    border-bottom: 5px solid black;
+    padding: 20px 0;
+    font-style: italic;
+    max-width: 450px;
+    margin: 40px auto;
+}
+
+
+video{
+
+    width: 100%;
+    height: auto;
+
+
+}
+
+.ancho{
+    
+    width: 100%;
+    height: auto;
+
+}
+
+footer{
+    text-align: center;
+    background-color: #778DA9;
+    padding: 20px;
+   
+}
+
+.listas {
+    margin: 100px auto;
+    background-color: #778DA9;
+    padding: 40px 60px;
+    max-width: 1500px;
+    border-radius: 10px;
+}
+
+.raya {
+    border-bottom: 5px solid black;
+    width: 75ch;
+}
+.videoyou {
+    width: 1500px;
+    height: 500px;
+    justify-content: center;
+    text-align: center;
+    display: block;
+}
+
+
+
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 100px auto;
+    background-color: #778DA9;
+    padding: 40px 60px;
+    max-width: 1500px;
+    border-radius: 10px;
+   
+}
+
+
+
+.foto1 {
+
+  max-width: 600px;
+}
+
+.foto2 {
+  
+  max-width: 400px;
+  display: block; 
+}
+
+.foto3 {
+  flex: 0 0 30%;    
+  max-width: 300px;
+width: 100%;
+  height: 600px;       
+  object-fit: cover;    
+  border-radius: 10px;
+  display: block;     
+}
+
+
+
+.foto1 img,
+.foto2 img,
+.foto3 img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+.tiktak {
+    justify-content: center;
+    text-align: center;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    max-width: 1500px;
+    margin: auto;
+    border-radius: 8px;
+}
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+input {
+    width: 100%;
+    padding: px;
+    margin-top: 5px;
+    border-radius: 4px;
+}
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 4px;
+}
+button {
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+}
